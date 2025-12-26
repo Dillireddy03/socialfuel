@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Social | Digital Marketing Agency</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<style>
+  
+  html {
+  scroll-behavior: smooth;
+}
+
+* {
+  transition: all 0.3s ease;
+}
+nav a {
+  position: relative;
+  margin-left: 24px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 2px;
+  background: var(--secondary);
+  transition: width 0.3s ease;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.hero-content h1 {
+  animation: fadeUp 0.8s ease forwards;
+}
+
+.hero-content p {
+  animation: fadeUp 1s ease forwards;
+}
+
+.hero-buttons {
+  animation: fadeUp 1.2s ease forwards;
+}
+.hero-image img {
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-18px); }
+  100% { transform: translateY(0); }
+}
+.cta {
+  position: relative;
+  overflow: hidden;
+}
+
+.cta::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(255,255,255,0.3);
+  transform: translateX(-100%);
+  transition: transform 0.4s ease;
+}
+
+.cta:hover::before {
+  transform: translateX(100%);
+}
+
+.cta:hover {
+  transform: scale(1.08);
+}
+.card {
+  position: relative;
+}
+
+.card:hover {
+  transform: translateY(-14px) scale(1.03);
+  box-shadow:
+    0 20px 40px rgba(56,189,248,0.35),
+    inset 0 0 0 1px rgba(56,189,248,0.5);
+}
+.step {
+  padding: 20px;
+  border-radius: 14px;
+}
+
+.step:hover {
+  background: rgba(56,189,248,0.08);
+  transform: translateY(-6px);
+}
+.testimonial {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.testimonial:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+}
+input:focus,
+textarea:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(56,189,248,0.4);
+  transform: scale(1.02);
+}
+
+button:hover {
+  transform: scale(1.07);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+</style>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">Social</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#process">Process</a>
+    <a href="#testimonials">Reviews</a>
+    <a href="#contact" class="btn">Get Started</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <h1>Elevate Your Brand with Social Digital Marketing</h1>
+    <p>We help businesses grow faster with SEO, social media, ads & high-impact content.</p>
+    <div class="hero-buttons">
+      <a href="#contact" class="cta">Get Free Strategy</a>
+      <a href="#services" class="ghost-btn">Explore Services</a>
+    </div>
+  </div>
+
+  <div class="hero-image">
+    <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984" alt="Digital Marketing Dashboard">
+  </div>
+</section>
+
+<!-- TRUST -->
+<section class="trust">
+  <p>Trusted by 500+ growing brands worldwide</p>
+  <div class="logos">
+    <span>Google</span>
+    <span>Meta</span>
+    <span>Shopify</span>
+    <span>HubSpot</span>
+    <span>Amazon</span>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <h2>Our Services</h2>
+  <p class="section-text">Everything you need to dominate digital growth.</p>
+
+  <div class="service-grid">
+    <article class="card">
+      <svg viewBox="0 0 24 24"><path d="M3 3h18v4H3zM3 10h18v11H3z"/></svg>
+      <h3>SEO Optimization</h3>
+      <p>Rank higher on Google and attract quality organic traffic.</p>
+    </article>
+
+    <article class="card">
+      <svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 100 18 9 9 0 000-18z"/></svg>
+      <h3>Social Media Marketing</h3>
+      <p>Build loyal communities and brand authority.</p>
+    </article>
+
+    <article class="card">
+      <svg viewBox="0 0 24 24"><path d="M2 12h20M12 2v20"/></svg>
+      <h3>PPC Advertising</h3>
+      <p>High-ROI paid campaigns with instant results.</p>
+    </article>
+
+    <article class="card">
+      <svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/></svg>
+      <h3>Content Marketing</h3>
+      <p>Story-driven content that converts visitors into customers.</p>
+    </article>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process" id="process">
+  <h2>Our Growth Process</h2>
+
+  <div class="steps">
+    <div class="step">
+      <span>01</span>
+      <h4>Research</h4>
+      <p>We analyze your market, audience & competitors.</p>
+    </div>
+    <div class="step">
+      <span>02</span>
+      <h4>Strategy</h4>
+      <p>Custom growth roadmap designed for your goals.</p>
+    </div>
+    <div class="step">
+      <span>03</span>
+      <h4>Execution</h4>
+      <p>SEO, ads & content executed with precision.</p>
+    </div>
+    <div class="step">
+      <span>04</span>
+      <h4>Scale</h4>
+      <p>Optimize, report & scale for maximum ROI.</p>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+  <div><h3>500+</h3><p>Clients</p></div>
+  <div><h3>200%</h3><p>ROI Growth</p></div>
+  <div><h3>1200+</h3><p>Campaigns</p></div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="testimonials">
+  <h2>What Clients Say</h2>
+
+  <div class="testimonial-grid">
+    <div class="testimonial">
+      <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="">
+      <p>“Social doubled our leads in 90 days. Exceptional team.”</p>
+      <h4>Rahul Sharma</h4>
+    </div>
+
+    <div class="testimonial">
+      <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="">
+      <p>“Clear strategy, transparent reporting & amazing ROI.”</p>
+      <h4>Anjali Mehta</h4>
+    </div>
+
+    <div class="testimonial">
+      <img src="https://randomuser.me/api/portraits/men/65.jpg" alt="">
+      <p>“Our online sales exploded after partnering with Social.”</p>
+      <h4>David Wilson</h4>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <h2>Let’s Grow Your Brand</h2>
+  <p class="section-text">Get a free digital marketing consultation.</p>
+
+  <form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Tell us about your business" required></textarea>
+    <button>Send Message</button>
+  </form>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <p>© 2025 Social Digital Marketing Agency</p>
+</footer>
+
+</body>
+</html>
